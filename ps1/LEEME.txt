@@ -1,0 +1,47 @@
+LUMINA CUSTOM | PS1 - VG2
+==========================================
+
+El cargador se ha adaptado de la página res3.html que utilizabas.
+Los controles táctiles, el menú visible y la opción de pantalla completa se conservan.
+La imagen de disco tiene dos pistas, por lo que se conserva su CUE.
+
+INSTALACIÓN
+1. Extrae este ZIP en tu computadora.
+2. En tu repositorio Lumina-Custom, abre la carpeta ps1 existente.
+   Copia allí el CONTENIDO de la carpeta ps1 de este paquete:
+     VG2.html
+     VG2.cue
+     VG2-manifest.json
+     VG2-partes/ (24 archivos .part)
+   No crees una segunda carpeta ps1 dentro de ps1.
+3. No borres res3.html, sus archivos, lumina.png ni las BIOS existentes.
+   NO incluyo ni es necesario volver a subir una BIOS que ya exista.
+4. Confirma los cambios y espera a que GitHub Pages complete su publicación.
+5. Abre la ruta:
+   https://zonkray.github.io/Lumina-Custom/ps1/VG2.html
+6. Pulsa Jugar. En móvil usa el teléfono en horizontal y pantalla completa.
+
+El cargador busca primero scph5500.bin (JP), y si no encuentra, scph5501.bin
+(US), ambas en ps1. Este juego es de Japón; si no inicia con tu BIOS
+actual, prueba con la BIOS japonesa de tu propia consola.
+El logo se busca en ../lumina.png; la portada opcional en portada-VG2.jpg.
+No se incluye la portada.
+
+NOTAS
+- Este ZIP ya contiene todas las partes; no ejecutes PREPARAR-VG2.cmd salvo
+  si preparas de nuevo un archivo VG2.zip que contenga el CUE y las pistas.
+- Cada fragmento de 20 MiB o menos se verifica por SHA-256.
+- El CUE queda dentro del ZIP reconstruido; nunca se sustituye por un CUE
+  de una sola pista, para mantener el audio.
+- El identificador de guardado es exclusivo de VG2.
+- La descarga inicial del disco es grande (~499 MB); utiliza Wi-Fi y un
+  navegador con memoria suficiente.
+- Un nombre abreviado no es un control de acceso. Un repositorio o sitio
+  público permite descubrir rutas y archivos.
+- Utiliza y publica únicamente contenido para el que tengas autorización
+  de distribución.
+- Se comprobó la integridad del disco y sus fragmentos; la ejecución
+  real debe probarse desde tu página publicada con la BIOS disponible.
+
+Los scripts PREPARAR-VG2.cmd y PREPARAR-VG2.ps1 son herramientas locales
+opcionales y no se deben subir al sitio.

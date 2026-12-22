@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "originalName": "VG2.zip",
+  "bytes": 499402677,
+  "parts": [
+    {
+      "file": "VG2.000.part",
+      "bytes": 20971520,
+      "sha256": "f0c8b175f5b5d2692e4f814d039e6d4758ed0525f87e4f18949c0cf307a54a99"
+    },
+    {
+      "file": "VG2.001.part",
+      "bytes": 20971520,
+      "sha256": "5313d28071aeace4d62ec516c2214e156d4caacd9b75acd552e0fb1a9ea4ca76"
+    },
+    {
+      "file": "VG2.002.part",
+      "bytes": 20971520,
+      "sha256": "32c185b3546ed4375416ddcbc975881f6a491de3669502d0efec1c23467945e0"
+    },
+    {
+      "file": "VG2.003.part",
+      "bytes": 20971520,
+      "sha256": "96ce5ff501fad689e57fd4eb94d6f0000926716a8ea9172459c87fd1bced780c"
+    },
+    {
+      "file": "VG2.004.part",
+      "bytes": 20971520,
+      "sha256": "cfd8f8ca194645fd54427fdd5369e2a82c018d1ea9f7b4c505aafa9dc6e988a9"
+    },
+    {
+      "file": "VG2.005.part",
+      "bytes": 20971520,
+      "sha256": "9fc0fa0ac7ed1f0d7ee663299536670dd42ceee68c32403b49426ea6e7da1da0"
+    },
+    {
+      "file": "VG2.006.part",
+      "bytes": 20971520,
+      "sha256": "38ecf5f07d2fbc19f1504cfa5e1b1647b5b8597a30b29b2e8309b628b1cb7b57"
+    },
+    {
+      "file": "VG2.007.part",
+      "bytes": 20971520,
+      "sha256": "08424800bf0a909948bfe245967c6807946c141c27a2519ccb9f2dac731a0666"
+    },
+    {
+      "file": "VG2.008.part",
+      "bytes": 20971520,
+      "sha256": "8cd4994eba7092b467dbe3f4d302caf5fb3de057a124cce8ab42a608fb71be3b"
+    },
+    {
+      "file": "VG2.009.part",
+      "bytes": 20971520,
+      "sha256": "4985faf27e711537cd80cff1680f88c17f3e3d2a9f84b12d273123c2fc0d2418"
+    },
+    {
+      "file": "VG2.010.part",
+      "bytes": 20971520,
+      "sha256": "55b2de3e7cf9f9072a7441f1511b1e95c0e819fc0ab486f2162f5d8d69130457"
+    },
+    {
+      "file": "VG2.011.part",
+      "bytes": 20971520,
+      "sha256": "daabdfef28039811b548286ff36355cff2986be9026ea3d88e3006809faba95f"
+    },
+    {
+      "file": "VG2.012.part",
+      "bytes": 20971520,
+      "sha256": "30456ae53c408846e0c22b989c3eb326ed7fa13fe33b47de0306e05473f68379"
+    },
+    {
+      "file": "VG2.013.part",
+      "bytes": 20971520,
+      "sha256": "c1f609a27ede7836e227506da640e145c3a4697c78452f2fd9dbfff62b2bb00a"
+    },
+    {
+      "file": "VG2.014.part",
+      "bytes": 20971520,
+      "sha256": "81e9ec4366640ba7a647f3eb54fb2f700d0a7cc39de59fc60305b7d37e3bf955"
+    },
+    {
+      "file": "VG2.015.part",
+      "bytes": 20971520,
+      "sha256": "e0cd8f5aa8b4b9e02a1e82854f8185d4e748e7977e118ee5d02c568db642fac6"
+    },
+    {
+      "file": "VG2.016.part",
+      "bytes": 20971520,
+      "sha256": "2d1d43f3b90d331140f9b7a346f93f1af7ddd966e0e84e42d337ce269e76e532"
+    },
+    {
+      "file": "VG2.017.part",
+      "bytes": 20971520,
+      "sha256": "a83116aae92cadcd6e78e5823a6c23aec80d9a8d37a168a5a99ee18d33b820ff"
+    },
+    {
+      "file": "VG2.018.part",
+      "bytes": 20971520,
+      "sha256": "d84537617e83776b6937ab5d0acc7f80690857874362a6e993849d43f49138da"
+    },
+    {
+      "file": "VG2.019.part",
+      "bytes": 20971520,
+      "sha256": "99865bc2774b6c983ecd892a76da14d923cdbd95b4763a7a8bb1c9267d99fba0"
+    },
+    {
+      "file": "VG2.020.part",
+      "bytes": 20971520,
+      "sha256": "823c1c97d45efe9be7bfc01f2d301ad88065514ef846733c029fff2c0cf016d1"
+    },
+    {
+      "file": "VG2.021.part",
+      "bytes": 20971520,
+      "sha256": "afbeb778fb724edc6e7dad704a6df1a101d06f3c1ea9041d5cabc665b9b9b460"
+    },
+    {
+      "file": "VG2.022.part",
+      "bytes": 20971520,
+      "sha256": "4ce5dba4688787c065a019c127618b983270adaf392e2410ee74b449b4ff5edb"
+    },
+    {
+      "file": "VG2.023.part",
+      "bytes": 17057717,
+      "sha256": "d56ccd155fbecb4c08d6c1815ade764a2bab7c1ca764c8dec952b191ce07d17b"
+    }
+  ],
+  "sha256": "d74d20722485dfd71c73b824e87b238db8409ddfeff34542862df4fdacaf659e"
+}
